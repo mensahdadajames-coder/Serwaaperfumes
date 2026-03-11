@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elysian Scents • Premium Fragrances</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0a1f3a 0%, #001429 100%);
+      color: #e8f4ff;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 60px 25px;
+      text-align: center;
+    }
+    .brand-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4.2rem;
+      font-weight: 700;
+      color: #d4eaff;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      margin: 0 0 8px;
+      text-shadow: 0 4px 20px rgba(212,234,255,0.25);
+    }
+    .tagline {
+      font-size: 1.35rem;
+      color: #a8c8ff;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      margin-bottom: 50px;
+    }
+    .hero-bottle {
+      position: relative;
+      margin: 50px auto 60px;
+      width: 220px;
+      height: 320px;
+      perspective: 1000px;
+    }
+    .bottle {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(145deg, #003366, #0066cc, #3399ff);
+      border-radius: 35% 35% 20% 20% / 60% 60% 40% 40%;
+      box-shadow: 
+        0 30px 80px rgba(0,0,0,0.7),
+        inset 0 15px 40px rgba(255,255,255,0.18),
+        0 0 60px rgba(51,153,255,0.4);
+      border: 1px solid rgba(160,212,255,0.35);
+      transform: rotateY(8deg) rotateX(5deg);
+      animation: subtle-float 12s ease-in-out infinite;
+    }
+    .cap {
+      position: absolute;
+      top: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 110px;
+      background: linear-gradient(#111122, #000011);
+      border-radius: 50% 50% 20% 20%;
+      border: 2px solid #c0d8ff;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+    .highlight {
+      position: absolute;
+      top: 20%;
+      left: 30%;
+      width: 40%;
+      height: 60%;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.45) 0%, transparent 60%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .main-text {
+      font-size: 1.9rem;
+      font-weight: 600;
+      color: #80d4ff;
+      margin: 20px 0 12px;
+      letter-spacing: 1px;
+    }
+    .duration {
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: #d4eaff;
+      margin: 0 0 40px;
+      text-shadow: 0 4px 15px rgba(212,234,255,0.3);
+    }
+    #contact-btn {
+      display: inline-block;
+      padding: 18px 55px;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #001429;
+      background: linear-gradient(90deg, #a8d4ff, #80c0ff, #a8d4ff);
+      background-size: 200% 100%;
+      border: none;
+      border-radius: 60px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 10px 35px rgba(168,212,255,0.4);
+      transition: all 0.4s ease;
+      animation: gradient-flow 5s ease infinite;
+    }
+    #contact-btn:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 60px rgba(168,212,255,0.55);
+    }
+    .phone {
+      font-size: 1.45rem;
+      color: #a8c8ff;
+      margin: 30px 0 20px;
+      letter-spacing: 1px;
+    }
+    .footer {
+      font-size: 1rem;
+      color: #80a0cc;
+      opacity: 0.85;
+      margin-top: 60px;
+    }
+
+    @keyframes subtle-float {
+      0%, 100% { transform: translateY(0) rotateY(8deg) rotateX(5deg); }
+      50% { transform: translateY(-18px) rotateY(8deg) rotateX(5deg); }
+    }
+    @keyframes gradient-flow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @media (max-width: 500px) {
+      .brand-name { font-size: 3.6rem; }
+      .duration { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="brand-name">Elysian Scents</h1>
+    <div class="tagline">Timeless Elegance • Unforgettable Essence</div>
+
+    <div class="hero-bottle">
+      <div class="cap"></div>
+      <div class="bottle">
+        <div class="highlight"></div>
+      </div>
+    </div>
+
+    <div class="main-text">Premium Freshness</div>
+    <div class="duration">24 – 48 Hours</div>
+
+    <button id="contact-btn">Contact Us on WhatsApp</button>
+
+    <div class="phone">+233 532 805 244</div>
+
+    <div class="footer">
+      Authentic Long-Lasting Fragrances • Any Scent, Any Deal Welcome<br>
+      Est. Kumasi • Quality You Can Trust
+    </div>
+  </div>
+
+  <script>
+    const phone = "233532805244";
+    const message = encodeURIComponent("Hello, I'm interested in your premium perfume collection and current deals.");
+
+    const waApp = `whatsapp://send?phone=\( {phone}&text= \){message}`;
+    const waWeb = `https://wa.me/\( {phone}?text= \){message}`;
+
+    document.getElementById("contact-btn").addEventListener("click", () => {
+      window.location = waApp;
+      setTimeout(() => { window.open(waWeb, "_blank"); }, 1500);
+    });
+  </script>
+</body>
+</html>
